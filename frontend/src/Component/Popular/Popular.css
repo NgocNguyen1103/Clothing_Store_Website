@@ -1,0 +1,27 @@
+.popular{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    height: 90vh;
+    margin-bottom: 0px;
+}
+
+.popular h1{
+    color: #e28559;
+    font-size: 40px;
+    font-weight: 500;
+}
+
+.popular hr{
+    width: 200px;
+    height: 6px;
+    border-radius: 10px;
+    background: #e28559;
+}
+
+.popular-item{
+    margin-top: 50px;
+    display: flex;
+    gap: 10px;
+}

@@ -1,0 +1,11 @@
+.add-product{
+    box-sizing: border-box;
+    width: 100%;
+    background: white;
+    margin: 10px 10px;
+    padding: 10px 30px;
+
+    .addproduct-thumbnail-img{
+        width: 200px;
+    }
+}
